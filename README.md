@@ -97,6 +97,14 @@ The project follows a complete Machine Learning workflow:
 - Plotly
 
 ---
+## Dataset
+
+The dataset file is excluded from GitHub because of GitHub file size limits.
+
+You can place your dataset manually inside:
+
+```bash
+dataset/data.csv
 
 # 📁 Project Structure
 
